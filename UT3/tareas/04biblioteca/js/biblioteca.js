@@ -193,18 +193,18 @@ export class Biblioteca{
 // --- CATÁLOGO INICIAL
 export const catalogo = new Biblioteca();
 
-catalogo.agregar(new Libro("El Quijote", "Miguel de Cervantes", 1605, 1250, "novela"));
-catalogo.agregar(new Libro("La casa de Bernarda Alba", "Federico García Lorca", 1945, 120, "teatro", false));
-catalogo.agregar(new Libro("Niebla", "Miguel de Unamuno", 1914, 280, "novela"));
-catalogo.agregar(new Libro("Bodas de sangre", "Federico García Lorca", 1933, 160, "teatro"));
-catalogo.agregar(new Libro("Campos de Castilla", "Antonio Machado", 1912, 210, "poesía"));
-catalogo.agregar(new Libro("La Regenta", "Leopoldo Alas Clarín", 1884, 980, "novela", false));
-catalogo.agregar(new Libro("Romancero gitano", "Federico García Lorca", 1928, 150, "poesía"));
-catalogo.agregar(new Libro("Ensayo sobre la ceguera", "José Saramago", 1995, 352, "ensayo"));
+catalogo.agregar(new Libro("Cien años de soledad", "Gabriel García Márquez", 1967, 471, "novela"));
+catalogo.agregar(new Libro("Don Juan Tenorio", "José Zorrilla", 1844, 190, "teatro", false));
+catalogo.agregar(new Libro("Veinte poemas de amor y una canción desesperada", "Pablo Neruda", 1924, 96, "poesía"));
+catalogo.agregar(new Libro("Pedro Páramo", "Juan Rulfo", 1955, 132, "novela"));
+catalogo.agregar(new Libro("El laberinto de la soledad", "Octavio Paz", 1950, 224, "ensayo", false));
+catalogo.agregar(new Libro("Luces de bohemia", "Ramón María del Valle-Inclán", 1924, 168, "teatro"));
+catalogo.agregar(new Libro("La sombra del viento", "Carlos Ruiz Zafón", 2001, 576, "novela"));
+catalogo.agregar(new Libro("Platero y yo", "Juan Ramón Jiménez", 1914, 138, "poesía", false));
 
 catalogo.cargarDesdeTexto(`
-Luces de bohemia;Ramón del Valle-Inclán;1924;160;teatro;si
-Platero y yo;Juan Ramón Jiménez;1917;180;poesía;si
-Cien años de soledad;Gabriel García Márquez;1967;471;novela;no
-El laberinto de la soledad;Octavio Paz;1950;250;ensayo;si
+Crónica de una muerte anunciada;Gabriel García Márquez;1981;120;novela;si
+La ciudad y los perros;Mario Vargas Llosa;1963;409;novela;no
+Veinte poemas de amor y una canción desesperada;Pablo Neruda;1924;90;poesía;si
+Doña Bárbara;Rómulo Gallegos;1929;390;novela;si
 `);
