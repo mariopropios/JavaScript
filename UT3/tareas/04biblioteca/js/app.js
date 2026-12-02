@@ -99,13 +99,13 @@ function pintarEstadisticas() {
 function simularPrestamos() {
   console.log("--- Simulación de préstamos ---");
 
-  console.log("Prestar El Quijote:", catalogo.libros[0].prestar());
-  console.log("Prestar Niebla:", catalogo.libros[2].prestar());
-  console.log("Prestar Campos de Castilla:", catalogo.libros[4].prestar());
+  console.log("Prestar:", catalogo.libros[0].prestar());
+  console.log("Prestar:", catalogo.libros[2].prestar());
+  console.log("Prestar:", catalogo.libros[4].prestar());
 
-  console.log("Devolver La casa de Bernarda Alba:", catalogo.libros[1].devolver());
+  console.log("Devolver:", catalogo.libros[1].devolver());
 
-  console.log("Intentar prestar otra vez El Quijote:", catalogo.libros[0].prestar());
+  console.log("Intentar prestar:", catalogo.libros[0].prestar());
 }
 
 
