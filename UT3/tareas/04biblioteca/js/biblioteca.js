@@ -158,10 +158,14 @@ export class Biblioteca{
         }).length;
 
         const prestados = total - disponibles;
-
+        /*
         const sumaPaginas = this.libros.reduce(function (acum, l) {
             return acum + l.paginas;
         }, 0);
+        */
+       // f. flecha
+       const sumaPaginas = this.libros.reduce((acum,l) => l.paginas + acum, 0);
+
 
         const mediaPaginas = total === 0 ? 0 : Math.round(sumaPaginas / total);
 
