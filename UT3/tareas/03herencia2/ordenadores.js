@@ -25,16 +25,6 @@ class Ordenador{
         return `${this.marca} ${this.modelo} - RAM: ${this.ram} GB, Disco: ${this.disco} GB y Pantalla: ${this.pulgadas}"`;
     }
 
-    /**
-    - Compara dos equipos por precio (para sort).
-    @param {Ordenador} a
-    @param {Ordenador} b
-    @returns {number}
-    */
-    static compararPrecio(a,b){
-        return a.precio() - b.precio();
-    }
-
 }
 
 // ORDENADOR -> PORTATIL
