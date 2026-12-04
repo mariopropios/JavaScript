@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Juguetes</title>
+    <style>
+        #contenedor_formulario{
+            background-color: rgb(40, 42, 44);
+            width: fit-content;      /* Se ajusta al contenido interior */
+            margin: 0 auto;          /* Centra el bloque horizontalmente */
+            padding: 20px 30px;      /* Aire interior para que no quede pegado */
+            border-radius: 16px;     /* Mejor usar px que % en contenedores */
+            text-align: center;
+            border-radius: 9%;
+        }
+        h5{
+            text-align: center;
+        }
+    </style>
+
+    <!-- SCRIPTS BOSTRAT-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!--FORMULARIO AÑADIR PRODUCTOS-->
+    <br><h5>FORMULARIO PARA AÑADIR JUGUETES</h5><br>
+    <div id="contenedor_formulario">
+        <form id="formulario">
+            <label for="nombre_producto">Nombre del producto:</label>
+            <input type="text" id="nombre_producto" placeholder="Juguete Tractor Agricola"><br><br>
+
+            <label for="precio_producto">Precio:</label>
+            <input type="number" id="precio_producto" placeholder="15.00 $"><br><br>
+
+            <label for="ruta_producto">Ruta imagen:</label>
+            <input type="text" id="ruta_producto" placeholder="img/nombre_imagen.jpg"><br><br>
+
+            <button class="btn btn-primary" id="btn" type="submit">AÑADIR</button>
+        </form>
+    </div>
+
+    <!--SCRIPT JAVASCRPT-->
+    <script src="script.js"></script>
+</body>
+</html>
