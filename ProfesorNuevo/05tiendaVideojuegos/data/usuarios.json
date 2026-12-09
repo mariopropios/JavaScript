@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "usuario": "LunaPixel",
+    "email": "luna.pixel@example.com",
+    "plataforma": "PC",
+    "nivel": 42,
+    "saldo": 25.5,
+    "premium": true
+  },
+  {
+    "id": 2,
+    "usuario": "DarkRunner",
+    "email": "darkrunner@example.com",
+    "plataforma": "PlayStation",
+    "nivel": 17,
+    "saldo": 0,
+    "premium": false
+  },
+  {
+    "id": 3,
+    "usuario": "MarioFan99",
+    "email": "mariofan99@example.com",
+    "plataforma": "Nintendo Switch",
+    "nivel": 63,
+    "saldo": 112.3,
+    "premium": true
+  },
+  {
+    "id": 4,
+    "usuario": "NoobMaster",
+    "email": "noobmaster@example.com",
+    "plataforma": "Xbox",
+    "nivel": 5,
+    "saldo": 9.99,
+    "premium": false
+  },
+  {
+    "id": 5,
+    "usuario": "SpeedQueen",
+    "email": "speedqueen@example.com",
+    "plataforma": "PC",
+    "nivel": 88,
+    "saldo": 47,
+    "premium": true
+  },
+  {
+    "id": 6,
+    "usuario": "RetroKid",
+    "email": "retrokid@example.com",
+    "plataforma": "PlayStation",
+    "nivel": 29,
+    "saldo": 3.75,
+    "premium": false
+  }
+]
