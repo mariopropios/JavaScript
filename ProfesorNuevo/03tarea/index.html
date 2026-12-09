@@ -1,83 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda de Cuadros</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <title>Tienda fiesta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 <body>
-    <!-- BARRA DE NAVEGACIÓN-->
-    <nav class="navbar lg:navbar-expand bg-1 fg-2">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="#">EXPOSICIÓN</a>
-        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon" aria-hidden="true"></span>
-        </button>
-        <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
-        <div class="drawer-header">
-            <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-        </div>
-        <div class="drawer-body">
-            <ul class="navbar-nav">
-            <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#">Productos</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#">Ofertas</a>
-            </li>
-            <li class="nav-item">
-                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                Pack productos
-                </button>
-                <div class="menu">
-                <a class="menu-item" href="#">Pack 1</a>
-                <a class="menu-item" href="#">Pack 2</a>
-                <a class="menu-item" href="#">Pack 3</a>
+    <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Breska</a>
+            <!-- Botón hamburguesa: solo aparece cuando el menú se pliega -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menu" aria-controls="menu"
+                    aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Esta es la parte del menú que se pliega -->
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    <a class="nav-link" href="#">Catálogo</a>
+                    <a class="nav-link" href="#">Ofertas</a>
+                    <a class="nav-link disabled" aria-disabled="true">Próximamente</a>
                 </div>
-            </li>
-            </ul>
+            </div>
         </div>
-        </dialog>
+    </nav>
+    <div class="container my-4">
+        <div class="d-flex flex-column flex-md-row gap-4">
+            <form id="formulario_productos" class="flex-fill">
+            <h5>Añadir a mano</h5>
+            <div class="mb-3">
+                <label for="input_nombre" class="form-label">Nombre</label>
+                <input id="input_nombre" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label for="input_precio" class="form-label">Precio</label>
+                <div class="input-group">
+                <input id="input_precio" type="number" class="form-control" min="0.01" step="0.01" required>
+                <span class="input-group-text">€</span>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="input_imagen" class="form-label">Ruta de la imagen</label>
+                <input id="input_imagen" class="form-control">
+            </div>
+            <button type="submit" class="btn btn-primary">Añadir producto</button>
+            </form>
+
+            <div class="vr d-none d-md-block"></div>
+            <hr class="d-md-none">
+
+            <form id="form-importar" class="flex-fill">
+            <h5>Importar desde JSON</h5>
+            <div class="mb-3">
+                <label for="input_importar" class="form-label">Fichero de productos</label>
+                <input id="input_importar" type="file" accept=".json,application/json" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-outline-primary">Importar productos</button>
+            </form>
+
+        </div>
     </div>
-
-    <!-- TARJETAS PRODUCTOS-->
-    <div class="d-flex flex-wrap gap-3">
-        <section class="card" style="max-width: 320px">
-            <img src="img/img1.jpg" class="card-img-top" alt="...">
-            <div class="card-body" name="cuadro1">
-                <h4 class="card-title">La cabra</h4>
-                <p class="card-text">Autor: Galileo </p>
-                <p class="card-text">Cabra. Mirada tranquila, cuernos altos y carácter de montaña </p>
-                <a href="#" class="btn-solid theme-primary">COMPRAR</a>
+    <div id="lista_productos" class="container my-4">
+        <div id="row_productos" class="row g-5">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card" name="abrigo1">
+                    <img src="/static/img/products/eugoods_57_489429_3x4.avif" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Abrigo mujer 1</h5>
+                        <p class="card-text">39.99€</p>
+                        <a href="#" class="btn btn-primary">Comprar</a>
+                    </div>
+                </div>
             </div>
-        </section>
-
-        <section class="card" style="max-width: 320px">
-            <img src="img/img1.jpg" class="card-img-top" alt="...">
-            <div class="card-body" name="cuadro2">
-                <h4 class="card-title">Lo que no se ve</h4>
-                <p class="card-text">Autor: Michel </p>
-                <p class="card-text">Compralo y no preguntes tanto, solo cuesta 10 pesetas </p>
-                <a href="#" class="btn-solid theme-primary">COMPRAR</a>
-            </div>
-        </section>
-
-        <section class="card" style="max-width: 320px">
-            <img src="img/img1.jpg" class="card-img-top" alt="...">
-            <div class="card-body" name="cuadro3">
-                <h4 class="card-title">Petrol</h4>
-                <p class="card-text">Autor: Zisko </p>
-                <p class="card-text">Compralo es un cuadro único, que transmite drama e indiferencia </p>
-                <a href="#" class="btn-solid theme-primary">COMPRAR</a>
-            </div>
-        </section>
+        </div>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script defer src="script.js"></script>
 </body>
 </html>
