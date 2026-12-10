@@ -3,6 +3,8 @@ let array_productos = [];
 const form_manual = document.querySelector('#formulario_productos');
 const form_import_json = document.querySelector('#form_importar');
 
+// CLASE PRODUCTO ------------------------
+
 class Product {
     constructor(nombre, precio, ruta_imagen="static/img/products/no_image.jpg") {
         this.id = ++product_id;
@@ -11,6 +13,8 @@ class Product {
         this.ruta_imagen = ruta_imagen;
     }
 }
+
+// TARJETA DE PRODUCTO ------------------------
 
 function crear_tarjeta(producto) {
 	//crear columna tarjeta
@@ -53,9 +57,11 @@ function crear_tarjeta(producto) {
 	return(card_col);
 }
 
-const product1 = new Product("Camiseta", 50)
-const product2 = new Product("Pantalón baggie", 55)
-const product3 = new Product("Zapatillas para correr mucho", 150)
+// Pruebas de creación de productos
+
+const product1 = new Product("Outfit entero", 219.99,"static/img/products/outfit1.png")
+const product2 = new Product("Zapatillas galacticas", 120,"static/img/products/zapatilla1.jpg")
+const product3 = new Product("Zapatillas", 150)
 
 array_productos = [product1, product2, product3]
 const row_products = document.querySelector("#lista_productos .row");
@@ -64,6 +70,8 @@ for (product of array_productos) {
     const new_card = crear_tarjeta(product);
     row_products.append(new_card);
 }
+
+// AÑADIR PRODUCTO JS ----------------------------------
 
 function anadir_producto(nombre, precio, imagen) {
 	let product;
@@ -85,6 +93,8 @@ function anadir_producto(nombre, precio, imagen) {
 	//añado el HTML de la tarjeta que he creado al row de tarjetas
 	row_products.append(new_tarjeta);
 }
+
+// EVENT LISTENERs -----------------------------------
 
 form_manual.addEventListener('submit', (event) => {
 	event.preventDefault(); // evitar refrescar la web

@@ -8,6 +8,16 @@ class Juguete{
         this.precio = precio;
         this.ruta = ruta;
     }
+
+    pintar(){
+    return `
+        <article class="tarjeta">
+            <img src="${this.ruta}" alt="${this.nombre}">
+            <h3>${this.nombre}</h3>
+            <p>${this.precio.toFixed(2)} €</p>
+            </article>
+        `;
+    }
 }
 
 // MÉTODO AÑADIR PRODUCTO
@@ -28,3 +38,4 @@ document.addEventListener('click', function(event){
         anadir_producto();
     }
 });
+
