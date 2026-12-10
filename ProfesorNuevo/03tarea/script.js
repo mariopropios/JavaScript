@@ -60,7 +60,7 @@ function crear_tarjeta(producto) {
 // Pruebas de creación de productos
 
 const product1 = new Product("Outfit entero", 219.99,"static/img/products/outfit1.png")
-const product2 = new Product("Zapatillas galacticas", 120,"static/img/products/zapatilla1.jpg")
+const product2 = new Product("Zapatillas galacticas", 120,"static/img/products/zapatilla1.png")
 const product3 = new Product("Zapatillas", 150)
 
 array_productos = [product1, product2, product3]
