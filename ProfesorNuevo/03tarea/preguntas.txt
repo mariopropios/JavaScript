@@ -1,0 +1,7 @@
+¿cuánto tarda en cargar vuestra web con esas imágenes? 
+
+¿Es un tiempo adecuado y aceptable para la experiencia del usuario? 
+
+¿Qué pasa si reduzco el tamaño de las imágenes? 
+
+¿Cuánto puedo reducir la imagen para mejorar el tiempo de carga sin que se empiece a ver mal en la web?

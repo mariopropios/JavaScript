@@ -62,8 +62,9 @@ function crear_tarjeta(producto) {
 const product1 = new Product("Outfit entero", 219.99,"static/img/products/outfit1.png")
 const product2 = new Product("Zapatillas galacticas", 119.99,"static/img/products/zapatilla1.png")
 const product3 = new Product("Reloj para muñeca fina", 149.99,"static/img/products/reloj1.png")
+const product4 = new Product("Funda mechero", 3.99,"static/img/products/funda_mechero1.png")
 
-array_productos = [product1, product2, product3]
+array_productos = [product1, product2, product3,product4]
 const row_products = document.querySelector("#lista_productos .row");
 
 for (product of array_productos) {
