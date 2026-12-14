@@ -1,7 +1,11 @@
-¿cuánto tarda en cargar vuestra web con esas imágenes? 
+-¿cuánto tarda en cargar vuestra web con esas imágenes? 
+La página termina de cargar en 181ms, se han transferido 2.1mb
 
-¿Es un tiempo adecuado y aceptable para la experiencia del usuario? 
+-¿Es un tiempo adecuado y aceptable para la experiencia del usuario? 
+181ms es un tiempo adecuado pero cuanto más se reduzca mejor para la web
 
-¿Qué pasa si reduzco el tamaño de las imágenes? 
+-¿Qué pasa si reduzco el tamaño de las imágenes? 
 
-¿Cuánto puedo reducir la imagen para mejorar el tiempo de carga sin que se empiece a ver mal en la web?
+
+-¿Cuánto puedo reducir la imagen para mejorar el tiempo de carga sin que se empiece a ver mal en la web?
+

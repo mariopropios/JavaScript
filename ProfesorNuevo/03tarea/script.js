@@ -63,8 +63,18 @@ const product1 = new Product("Outfit entero", 219.99,"static/img/products/outfit
 const product2 = new Product("Zapatillas galacticas", 119.99,"static/img/products/zapatilla1.png")
 const product3 = new Product("Reloj para muñeca fina", 149.99,"static/img/products/reloj1.png")
 const product4 = new Product("Funda mechero", 3.99,"static/img/products/funda_mechero1.png")
+const product5 = new Product("Abrigo corto", 89.99, "static/img/products/abrigo1.jpg")
+const product6 = new Product("Outfit gris", 189.99, "static/img/products/outfit2.png")
+const product7 = new Product("Zapatilla blanca", 99.99, "static/img/products/zapatilla1.png")
+const product8 = new Product("Reloj negro", 129.99, "static/img/products/reloj1.png")
+const product9 = new Product("Funda negra", 4.99, "static/img/products/funda_mechero1.png")
+const product10 = new Product("Outfit blanco", 209.99, "static/img/products/outfit1.png")
+const product11 = new Product("Abrigo largo", 139.99, "static/img/products/abrigo1.jpg")
+const product12 = new Product("Zapatilla running", 109.99, "static/img/products/zapatilla1.png")
+const product13 = new Product("Reloj acero", 159.99, "static/img/products/reloj1.png")
+const product14 = new Product("Outfit noche", 249.99, "static/img/products/outfit2.png")
 
-array_productos = [product1, product2, product3,product4]
+array_productos = [product1, product2, product3,product4,product5,product6,product7,product8,product9,product10,product11,product12,product13,product14]
 const row_products = document.querySelector("#lista_productos .row");
 
 for (product of array_productos) {
